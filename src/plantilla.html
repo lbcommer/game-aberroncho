@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El Aberroncho</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Juego de plataformas en 2D para ordenador, móvil y tablet.">
+<meta name="theme-color" content="#2b4a80">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%237b2326'/%3E%3Ccircle cx='12' cy='12' r='9' fill='%23c4524a'/%3E%3Cg fill='%23fbe3d2'%3E%3Ccircle cx='8' cy='9' r='1.8'/%3E%3Ccircle cx='14' cy='7' r='1.4'/%3E%3Ccircle cx='16' cy='13' r='2'/%3E%3Ccircle cx='10' cy='15' r='1.8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@500;700;800&display=swap">
+<style>
+/*ESTILOS*/
+</style>
+</head>
+<body>
+<div id="app">
+ <div id="stage"><canvas id="cv" aria-label="Escenario del juego"></canvas>
+  <div id="hud"><span id="hearts" aria-label="Vidas"></span>
+   <span><svg viewBox="0 0 24 24"><g fill="#a03a7c"><circle cx="8" cy="10" r="4"/><circle cx="16" cy="10" r="4"/><circle cx="12" cy="15" r="4"/><circle cx="12" cy="9" r="4"/><circle cx="12" cy="20" r="3"/></g><path d="M12 6V1l6 2z" fill="#7dbb4a"/></svg><b id="nu">0</b></span>
+   <span><svg viewBox="0 0 24 24"><path fill="#ffc93c" d="M12 1l3.4 7 7.6 1-5.600 5.300 1.400 7.700-6.800-3.700L5.200 22l1.400-7.700L1 9l7.600-1z"/></svg><b id="ns">0/5</b></span>
+   <span id="clock">0:00</span>
+   <div class="r"><button id="snd" aria-label="Sonido"></button><button id="ful" aria-label="Pantalla completa" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button id="pau" aria-label="Pausa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button></div>
+   <div id="track"><i></i></div></div>
+  <div id="zone" aria-live="polite"></div><div id="cap" aria-live="polite"></div><div id="boss" hidden></div>
+ </div>
+ <div id="ctl"><div class="z" id="zl"></div><div class="z" id="zr"></div>
+  <div id="stick"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path class="lf" d="M17 42l-8 8 8 8"/><path class="rt" d="M83 42l8 8-8 8"/></svg><div id="knob"></div></div>
+  <div class="ab" id="hitb"><i></i><svg id="cool" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.500 10.500c0-1.200.9-2 2-2s1.800.7 1.900 1.500V7.500c0-1.200.8-2 1.900-2s1.900.8 1.900 2V7c0-1.200.8-1.900 1.900-1.900S16 5.800 16 7v1.300c.2-.8.9-1.300 1.700-1.300 1.100 0 1.800.8 1.800 2v5.200c0 3.400-2.500 5.800-6.200 5.800H11c-3.900 0-6.500-2.500-6.500-6z"/><path d="M8.400 9.500V13M12.200 8v5M16 8.500V13" stroke="#14523d" stroke-width="1.100" stroke-linecap="round"/></svg></div>
+  <div class="ab" id="jump"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l7-7 7 7M5 19l7-7 7 7"/></svg></div></div>
+ <div class="ov" id="start"><div><h1>El Aberroncho</h1><div id="foot"><div class="row"><button class="go" id="play" disabled>Preparando…</button><button class="alt" id="cont" hidden>Seguir donde estaba</button></div><p id="how"></p></div></div></div>
+ <div class="ov" id="pause" hidden><div><h2>Pausa</h2><div class="row"><button class="go" id="res1">Seguir</button><button class="alt" id="again1">Empezar de cero</button></div>
+  <div id="set"><label class="tc">Tamaño de los mandos<input type="range" id="oSize" min=".8" max="1.300" step=".05" value="1"></label><label class="tc">Mandos para zurdos<input type="checkbox" id="oLeft"></label><label class="tc">Vibración<input type="checkbox" id="oVib" checked></label><label>Gráficos<select id="oGfx"><option value="auto">Automáticos</option><option value="2">Altos</option><option value="1">Medios</option><option value="0">Ligeros</option></select></label></div></div></div>
+ <div class="ov" id="end" hidden><div><h2>¡Has llegado!</h2><p id="best"></p><dl id="res"></dl><button class="go" id="again2">Otra vez</button></div></div>
+</div>
+<script>
+{
+/*CODIGO*/
+}
+</script>
+</body>
+</html>
