@@ -46,6 +46,12 @@ npm run build
 | `src/juego.js` | Sonido, mandos, marcadores, ajustes y bucle principal |
 | `src/plantilla.html`, `src/estilos.css` | Página e interfaz |
 
+## Versión
+
+El número de versión está en `package.json` y aparece en la portada. Con cada cambio se sube ahí (`npm version patch --no-git-tag-version`) y se ejecuta `npm run build`.
+
+El icono se dibuja con el propio código del juego. Si cambia el personaje, `npm run iconos` lo vuelve a generar en `icons/` (necesita Playwright).
+
 ## Pruebas
 
 ```

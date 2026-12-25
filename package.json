@@ -1,10 +1,11 @@
 {
   "name": "game-aberroncho",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "private": true,
   "description": "El Aberroncho: juego de plataformas en 2D para navegador",
   "scripts": {
     "build": "node build.js",
+    "iconos": "node herramientas/iconos.js",
     "test": "node tests/recorrido.js && node tests/jefe-y-estrellas.js"
   }
 }
